@@ -3,7 +3,7 @@
 </div>
 
 ## 💬 About [xViperAG](https://github.com/xViperAG) 
-👋 Hi! I'm xViperAG, and I am an active developer for Rising Hope, as well as a maintainer and owner of Morningstar Development.
+👋 Hi! I'm xViperAG, and I am a former developer for FiveM, as well as a maintainer and owner of Morningstar Development.
 
 I started doing development work back in 2022, when I was looking to find a new server and wanted to start fresh, and with the knowledge that I had gained as I started working on my major in Computer Science / Computer Networking and Cybersecurity in '21, I decided to kick start my journey from there.
 
