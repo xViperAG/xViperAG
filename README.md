@@ -1,11 +1,28 @@
-<div align="center">
-  <img src="https://i.postimg.cc/xjFwQtzg/Untitled-design-1.png" width="720">
-</div>
+# Hi, I'm xViperAG 👋
 
-## 💬 About [xViperAG](https://github.com/xViperAG) 
-👋 Hi! I'm xViperAG, and I am a former developer for FiveM, as well as a maintainer and owner of Morningstar Development.
+I'm a web developer who started coding in 2022, building on Computer Science studies I began in 2021. I run **[Morningstar Tech Solutions](https://morningstartechsolutions.com)**, where I build websites for clients.
 
-I started doing development work back in 2022, when I was looking to find a new server and wanted to start fresh, and with the knowledge that I had gained as I started working on my major in Computer Science / Computer Networking and Cybersecurity in '21, I decided to kick start my journey from there.
+## What I'm working with
+- **Learning:** TypeScript, JavaScript
+- **Also comfortable with:** HTML, Lua
+
+## Web projects
+- [East Coast Brush Works](https://eastcoastbrushworks.com)
+- [Morningstar Tech Solutions](https://morningstartechsolutions.com)
+- WynterWyllowWolfe *(in progress)*
+- Vault_Astro *(in progress)*
+
+## My FiveM / RedM background
+Before moving to web development, I spent years in the FiveM and RedM community. I helped build or contribute to:
+
+YggdrasilRP · Rising Hope RP · OuroborosRP · Brighter Times RP · QR RedM · Renewed Development · JixelScripts · Brazzers-Development · KevinScripts
+
+## About Viper-Scripts
+[Viper-Scripts](https://github.com/Viper-Scripts) (formerly Morningstar Development) holds work I created or helped build during that time. I've permanently stepped away from FiveM development, so **these repositories are unmaintained**. Feel free to fork and learn from them.
+
+## Let's connect
+🌐 [morningstartechsolutions.com](https://morningstartechsolutions.com)
+<!-- Add any other links you want here: Discord, email, etc. -->
 
 <p align="center">
   <tr>
