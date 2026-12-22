@@ -9,7 +9,7 @@ I'm a web developer who started coding in 2022, building on Computer Science stu
 ## Web projects
 - [East Coast Brush Works](https://eastcoastbrushworks.com)
 - [Morningstar Tech Solutions](https://morningstartechsolutions.com)
-- WynterWyllowWolfe *(in progress)*
+- [Sierra Mercer Books](https://sierramercerbooks.pages.dev)
 - Vault_Astro *(in progress)*
 
 ## My FiveM / RedM background
